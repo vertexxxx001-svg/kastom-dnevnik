@@ -1,0 +1,8 @@
+{
+  "baseUrl": "https://sgo.example.ru",
+  "school": "МБОУ СОШ № 1",
+  "login": "ИвановИ",
+  "password": "твой_пароль",
+  "accessKey": "",
+  "port": 3000
+}
